@@ -27,7 +27,7 @@ File > export settings file // Exports a text based copy of a settings sheet
 
 File > import database for merge // As it says
 
-File > import keyfile // Windows keyfile without melting it to the registery
+File > import regfile // Imports Windows regfile to a  registery sheet without melting it to the registery
 
 ===============================================
 Edit > undo // change the last done settings in the database or if group or file is choosen, in that file or group.
