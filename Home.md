@@ -82,8 +82,16 @@ This panes can also have tabs. and the setup can be saved untill next time you s
 
 Also there is of cource a command line interface for all thees functions.
 
-Well there she is my Darling missed for so long. Now i just Hope that I share this dream with some lovefull and sweet programers.
+Voilà
+Well there she is my Darling I have missed for so long. Now i just Hope that I share this dream with some lovefull and sweet programers.
 If you see my vision here and have some time on your hands Please dont be shy to contact me and see how we could get this going. If you dont have this time on the hands but like the outlook please recomend programers you know to come by and take a look. Give advice. It truely would be a big win to get this bird flying. 
-Windows are dying with windows 10 that dont even give its users admin rights and becomming imposible to run effectively warezed anymore. My friend that is a old gamer and have serviced Windows for many years have some update files that have choked and he CAN'T remove them becauce there is no admin anymore lol. So Everytime his system hangs (and it does.. we know that :) he has to reboot and must wait around 30min while they try try and try.. to install.. LoL Its a circus. A freakshow in dll. SoNow is the time to kick ass and steal souls for Linux and other secure and free OS's I say. The smooth ride wins!
-Also if you get my filosofie of the smooth ride check out Ali.. a much smaller project. But nice!
+
+Windows are dying with windows 10 that dont even give its users admin rights and becomming imposible to run effectively warezed anymore. 
+My friend that is a old gamer and have serviced Windows for many years have some update files that have choked and he CAN'T remove them becauce there is no admin anymore lol. So Everytime his system hangs (and it does.. we know that :) he has to reboot and must wait around 30min while they try try and try.. to install.. LoL. Its a circus. A freakshow in pure dll. 
+
+SoNow is the time to kick ass and steal souls for Linux and other secure and free OS's I say. 
+The smooth ride wins!
+
+Also if you get my filosofie of the smooth ride check out Ali.. a much much smaller project. But nice!
+
 Be happy and love mice.. We are winning :)
