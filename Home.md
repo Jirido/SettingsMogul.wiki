@@ -40,11 +40,12 @@ Edit > search in time // pops up dialog where you can put in time range. Can be 
 
 Edit > setting // edit timestamp, history, notes etc of an settings item, sheet or whole group. This can also be accessed by doubleclicking on the item in the tree. This can be a range of attributes. Timestamp, history, notes, associations, occurences and so on. custom atribute groups can be made in Mogul-settings
 
-Edit > Mogul-settings // Here you can set default sorting options, theme, font size, encryption. Here you also can choose items for the iconbased quick toolbar from the menu items. Also choose if the groups are called libraries or whatever in what level in the hierarki. Default is OS>Version>Host>user. This can be overridden in the tree by context menu > rename. > choose icon. Also keybindings can be asined for every menue item. Additional atribut groups can also be made. This can of cource also be edited in a settings sheet.
+Edit > Mogul-settings // Here you can set default sorting options, theme, font size, encryption. Here you also can choose items for the iconbased quick toolbar from the menu items. Also choose if the groups are called libraries or whatever in what level in the hierarki. Default is OS>Version>Host>user. This can be overridden in the tree by context menu > rename. > choose icon. Also keybindings can be asigned for every menue item. Additional attribut groups can also be made. This can of cource also be edited in a settings sheet.
+Also color for different cind of sheets can be set.
 
 ===============================================
 
-Tools > settings collector // Lets you stepp around in your different settings sheets and collect "settings" in a "virtual" settings sheet. With every setting comes the settings true file and location. The collected settings in their original place representing the actuall settings file are changed in sync with changes in the assembled "virtual" sheet. This sync goes both ways and goes for all atribute if not explicit choosen not to for an atribute. Every change in an attribute has a history both front and backward in the undo and redo history if not explict erased.
+Tools > settings collector // Lets you step around in your different settings sheets and collect "settings" in a "virtual" settings sheet. With every setting comes the settings true file and location. The collected settings in their original place representing the actuall settings file are changed in sync with changes in the assembled "virtual" sheet. This sync goes both ways and goes for all atribute if not explicit choosen not to for an attribute. Every change in an attribute has a history both front and backward in the undo and redo history if not explict erased.
 
 Tools > create settings modes // here you can create one click settings modes that you can use to quickly change a lot of settings in one time. also software can be implemented in this "Modes"
 
@@ -62,7 +63,7 @@ Tools > backup  // tool to backup files before an install to make a diff posible
 
 Tools > registry cleaner with option to make backup regfiles for easy revert
 
-Tools > External settings manager recorder.// where you can use external settings manager tru Mogul and record changes, This is plugin system based and work by sandboxing the actual programs
+Tools > External settings manager recorder.// where you can use external settings manager trough Mogul and record changes, This is plugin system based and work by sandboxing the actual programs
 
 Tools > install of settings manager plugin. // option to uninstall one
 
@@ -76,12 +77,13 @@ About > About Mogul. Link to SettingsMogul at github and mention of all contribu
 About > System sumary.
 
 =============================================
-The settings edit pane can be split up to at most 4 panes where one can edit atributes of a settings sheet or compair and even do diffs between different settings modes. What one want where can be set tru the context menu. The tree can be hidden with a shorthand.
+The settings edit pane can be split up to at most 4 panes where one can edit atributes of a settings sheet or compair and even do diffs between different settings modes. What one want where can be set tru the context menu.
+This panes can also have tabs. and the setup can be saved untill next time you start SettingsMogul. The tree can be hidden with a shorthand.
 
 Also there is of cource a command line interface for all thees functions.
 
-Well there she is my Darling. Now i just Hope that I share this dream with some lovefull and sweet programers.
-If you see my vision here and have some time on your hands Please dont be shy to contact me and see how we could get this going. If you dont have this time on the hands but like the outlook please recomend programers you know to come by and take a look. It truely would be a big win to get this bird flying. 
-Windows are dying with windows 10 that dont even give its users admin rights and becomming imposible to run warezed effectively anymore. Now is the time to kick as and steal souls for Linux and other secure and free OS's.
-Also if you get my filosofie of the smooth ride check out Ali.. a much smaller project.
+Well there she is my Darling missed for so long. Now i just Hope that I share this dream with some lovefull and sweet programers.
+If you see my vision here and have some time on your hands Please dont be shy to contact me and see how we could get this going. If you dont have this time on the hands but like the outlook please recomend programers you know to come by and take a look. Give advice. It truely would be a big win to get this bird flying. 
+Windows are dying with windows 10 that dont even give its users admin rights and becomming imposible to run effectively warezed anymore. My friend that is a old gamer and have serviced Windows for many years have some update files that have choked and he CAN'T remove them becauce there is no admin anymore lol. So Everytime his system hangs (and it does.. we know that :) he has to reboot and must wait around 30min while they try try and try.. to install.. LoL Its a circus. A freakshow in dll. SoNow is the time to kick ass and steal souls for Linux and other secure and free OS's I say. The smooth ride wins!
+Also if you get my filosofie of the smooth ride check out Ali.. a much smaller project. But nice!
 Be happy and love mice.. We are winning :)
