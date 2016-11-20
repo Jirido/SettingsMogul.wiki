@@ -51,6 +51,8 @@ Tools > create settings modes // here you can create one click settings modes th
 
 Tools > Apply setting modes // here you can change many settings at ones and even install program suits in OS that suports it. Like Linux :) this commes with a optional fallback safe where changes are reverted after one reboot/logout-in/optional-time if not confirmed as acepted.
 
+Tools > Software listings // lists software explicidly installed by you so that it is easier to migrate. Render list suitable to feed to package managers. For windows and mac lists files in programfiles that not are the default. also can list the startmenu entries.
+
 Tools > regedit+ // edit register keys and have option to import keys and timestamp them. All changes are saved in the database and sorted under OS, host and time of change.
 
 Tools > regfiles creater. // a tool to collect registry keys and values to create mergable regfiles.
@@ -86,8 +88,10 @@ Voilà
 Well there she is my Darling I have missed for so long. Now i just Hope that I share this dream with some lovefull and sweet programers.
 If you see my vision here and have some time on your hands Please dont be shy to contact me and see how we could get this going. If you dont have this time on the hands but like the outlook please recomend programers you know to come by and take a look. Give advice. It truely would be a big win to get this bird flying. 
 
+Next thing i write should not disencourage Windows and Mac users to engage as it only is an expression of me and my frustration over the slopy security and privicy policys of this dominant OS. I can be easy dominated trought engagement and direct democracy.. Smoothest ride winns!
+
 Windows are dying with windows 10 that dont even give its users admin rights and becomming imposible to run effectively warezed anymore. 
-My friend that is a old gamer and have serviced Windows for many years have some update files that have choked and he CAN'T remove them becauce there is no admin anymore lol. So Everytime his system hangs (and it does.. we know that :) he has to reboot and must wait around 30min while they try try and try.. to install.. LoL. Its a circus. A freakshow in pure dll. 
+My friend that is a old gamer and have serviced Windows for many years have some update files that have choked and he CAN'T remove them becauce there is no admin anymore lol. So Everytime his system hangs (and it does.. we know that :) he has to reboot and must wait around 30min while they try try and try.. to install.. LoL. Its a circus. A freakshow in pure dll. And he swears and sighs..
 
 SoNow is the time to kick ass and steal souls for Linux and other secure and free OS's I say. 
 The smooth ride wins!
