@@ -1,6 +1,6 @@
 Welcome to the SettingsMogul wiki!
 
-This programs biggest purpose for ME is to catch windows and mac users and make possible a smooth transition to Linux or any other free and secure OS together with a program they already feel home and confortable with.
+This programs biggest purpose for ME is to catch Windows and Mac users and make possible a smooth transition to Linux or any other free and secure OS together with a program they already feel home and confortable with.
 
 This program aim to do that by making the whole world of settings and tweeking systems more humane for NONE professionals and computer newbees. Its NOT a program for coders and Linux wizards,, It's for Mothers, the marketplase salesman, the sea captain and his crew and the rest that dont want or can make linux a hobby for some years to get it to work like they want.  Changeing an Os can be a major thing in life.. especially to something so free and dynamic as Linux OS and that is also used by only 1% of computor users. You dont just ask your neighbour boy for some help do you..
 
